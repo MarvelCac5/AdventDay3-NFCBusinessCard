@@ -1,15 +1,33 @@
-KiCad Local History Directory
-=============================
-
-This directory contains automatic snapshots of your project files.
-KiCad periodically saves copies of your work here, allowing you to
-recover from accidental changes or data loss.
-
-You can browse and restore previous versions through KiCad's
-File > Local History menu.
-
-To disable this feature:
-  Preferences > Common > Project Backup > Enable automatic backups
-
-This directory can be safely deleted if you no longer need the
-history, but doing so will permanently remove all saved snapshots.
+PCB Price
+$2.00 
+Via Covering:
+$0.00
+Special Offer:
+$2.00
+Standard PCBA Price
+$59.07 
+Setup Fee:
+$25.75
+Stencil:
+$8.27
+Panel:
+$0.00
+Large Size:
+$0.00
+Components(4 items):
+$1.58
+Feeders Loading fee: 
+$6.20
+SMT Assembly 
+$0.23
+PCB assembly fixture 
+$16.54
+Packaging fee:
+$0.50
+Build Time: 
+PCB:
+24 hours
+$0.00
+Assembly:
+$0.00
+$49.63
